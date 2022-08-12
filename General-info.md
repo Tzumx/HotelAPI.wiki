@@ -95,3 +95,5 @@ Users have basic information, such as:
     * email
     * name
     * password
+    * is_active
+    * is_admin
