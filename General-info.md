@@ -8,9 +8,9 @@ This project serves a simple hotel administrations system API that includes the 
     * requests can be created, viewed, updated, and deleted
 
 ## Room categories (types)
-Room categories has room's characteristics.
+Room categories have room's characteristics.
 
-A room category has basic information, such as:
+A room categories have basic information, such as:
 
     * id
     * name
@@ -18,9 +18,9 @@ A room category has basic information, such as:
     * description
 
 ## Room features
-Room features has many-to-many connection with room categories. Each room can have some features and vice versa each feature can be in many room's category.
+Room features have many-to-many connection with room categories. Each room can have some features and vice versa, each feature can be in many room's category.
 
-A room features has basic information, such as:
+A room features have basic information, such as:
 
     * id
     * feature
@@ -29,7 +29,7 @@ A room features has basic information, such as:
 Room is the main unit when working with bookings. Each room must be connected with one room categories (types) to get information about price and features in the room.
 Rooms are identified by their room number.
 
-A room has basic information, such as:
+A rooms have basic information, such as:
 
     * number
     * room category
@@ -47,7 +47,7 @@ Guests can have multiple bookings and have basic information, such as:
 ## Bookings
 Bookings are connected to guests and rooms. When a guest makes a booking, only one room is assigned. Hotel staff can not change is_paid checkbox - it is calculated automatically based on payments.
 
-Booking have basic information, such as:
+Bookings have basic information, such as:
 
     * id
     * room number
@@ -62,9 +62,9 @@ Booking have basic information, such as:
     * created_at
 
 ## Payments
-Payments has the information about all financial transactions. Each payment connected with one booking. After adding each payment is_paid checkbox is recalculate for connected booking.
+Payments have the information about all financial transactions. Each payment connected with one booking. After adding each payment is_paid checkbox is recalculating for connected booking.
 
-Payment have basic information, such as:
+Payments have basic information, such as:
     
     * id
     * booking id
@@ -85,3 +85,13 @@ Requests have basic information, such as:
     * price
     * updated_at
     * created_at    
+
+## Users
+Have two types of users: ordinary staff and admins. Admins additionally can add, change and delete any user.
+
+Users have basic information, such as:
+
+    * id
+    * email
+    * name
+    * password
