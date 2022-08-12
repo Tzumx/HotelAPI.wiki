@@ -1,5 +1,5 @@
 # Hotel_API
-Generic Hotel API for a basic hotel administrations system created with FastAPI and PostgreSQL.
+Generic Hotel API for a basic hotel administrations system created with FastAPI and PostgreSQL to simplify and structure hotel operations.
 
 Features
 
