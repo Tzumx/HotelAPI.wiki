@@ -14,7 +14,8 @@
 
 `alembic upgrade head`
 
-* #### Edit environment file .env (look .env_example for an example).
+* #### Edit environment file .env
+ (look .env_example for an example).
 
 * #### Start the service.
 
