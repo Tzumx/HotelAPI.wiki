@@ -14,6 +14,8 @@
 
 `alembic upgrade head`
 
+* #### Edit environment file .env (look .env_example for an example).
+
 * #### Start the service.
 
 `uvicorn main:app --host 0.0.0.0 --port 8001`
