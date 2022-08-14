@@ -224,7 +224,7 @@
                 <td>79</td>
                 <td>40</td>
                 <td>0</td>
-                <td class="right" data-ratio="39 79">49%</td>
+                <td class="right" data-ratio="69 79">87%</td>
             </tr>
         </tbody>
         <tfoot>
@@ -233,7 +233,7 @@
                 <td>1077</td>
                 <td>131</td>
                 <td>0</td>
-                <td class="right" data-ratio="946 1077">88%</td>
+                <td class="right" data-ratio="946 1077">91%</td>
             </tr>
         </tfoot>
     </table>
