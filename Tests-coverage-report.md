@@ -173,9 +173,9 @@
             <tr class="file">
                 <td class="name left">routers\users.py</a></td>
                 <td>33</td>
-                <td>9</td>
+                <td>1</td>
                 <td>0</td>
-                <td class="right" data-ratio="24 33">73%</td>
+                <td class="right" data-ratio="32 33">97%</td>
             </tr>
             <tr class="file">
                 <td class="name left">schemas\bookings.py</a></td>
