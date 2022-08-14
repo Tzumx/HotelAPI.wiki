@@ -222,7 +222,7 @@
             <tr class="file">
                 <td class="name left">utils\users.py</a></td>
                 <td>79</td>
-                <td>40</td>
+                <td>10</td>
                 <td>0</td>
                 <td class="right" data-ratio="69 79">87%</td>
             </tr>
@@ -231,7 +231,7 @@
             <tr class="total">
                 <td class="name left">Total</td>
                 <td>1077</td>
-                <td>131</td>
+                <td>93</td>
                 <td>0</td>
                 <td class="right" data-ratio="946 1077">91%</td>
             </tr>
