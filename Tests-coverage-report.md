@@ -9,7 +9,7 @@
 <header>
     <div class="content">
         <h1>Coverage report:
-            <span class="pc_cov">88%</span>
+            <span class="pc_cov">91%</span>
         </h1>
         <aside id="help_panel_wrapper">
             <input id="help_panel_state" type="checkbox">
