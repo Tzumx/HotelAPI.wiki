@@ -11,22 +11,12 @@
         <h1>Coverage report:
             <span class="pc_cov">92%</span>
         </h1>
-        <aside id="help_panel_wrapper">
-            <input id="help_panel_state" type="checkbox">
-        </aside>
-        <form id="filter_container">
-            <input id="filter" type="text" value="" placeholder="filter..." />
-        </form>
-        <p class="text">
-            <a class="nav" href="https://coverage.readthedocs.io">coverage.py v6.4.2</a>,
-            created at 2022-08-14 20:37 +0300
-        </p>
     </div>
 </header>
 <main id="index">
-    <table class="index" data-sortable>
+    <table class="index">
         <thead>
-            <tr class="tablehead" title="Click to sort">
+            <tr class="tablehead">
                 <th class="name left" aria-sort="none" data-shortcut="n">Module</th>
                 <th aria-sort="none" data-default-sort-order="descending" data-shortcut="s">statements</th>
                 <th aria-sort="none" data-default-sort-order="descending" data-shortcut="m">missing</th>
@@ -244,10 +234,6 @@
         </p>
     </div>
     <aside class="hidden">
-        <a id="prevFileLink" class="nav" href="d_c810615cce0f7acb_users_py.html"/>
-        <a id="nextFileLink" class="nav" href="d_939b3af9c15a53c0_bookings_py.html"/>
-        <button type="button" class="button_prev_file" data-shortcut="["/>
-        <button type="button" class="button_next_file" data-shortcut="]"/>
         <button type="button" class="button_show_hide_help" data-shortcut="?"/>
     </aside>
 </footer>
